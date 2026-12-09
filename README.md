@@ -55,7 +55,7 @@ Amazon Simple Storage Service (Amazon S3) is an object storage service used to s
 
 
 ### Bucket Policy
-<img width="1917" height="1030" alt="Screenshot 2026-12-04 194907" src="https://github.com/user-attachments/assets/616a410a-5db4-4595-9781-2ab17c5bb46f" />
+<img width="1913" height="1022" alt="Screenshot 2026-12-04 194735" src="https://github.com/user-attachments/assets/ea9fef8c-b59e-41b2-b554-0c5025d74184" />
 
 
 
